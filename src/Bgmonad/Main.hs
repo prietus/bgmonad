@@ -30,7 +30,7 @@ launch = do
     ["--still"] -> runBgmonad still
     ["--still", f] -> runBgmonad still { wallpaper = image f }
     ["--help"] -> usage >> exitSuccess
-    ["--version"] -> putStrLn "bgmonad 0.1.0" >> exitSuccess
+    ["--version"] -> putStrLn "bgmonad 0.1.1" >> exitSuccess
     [] -> do
       d <- getDirs
       have <- doesFileExist (cfgSource d)

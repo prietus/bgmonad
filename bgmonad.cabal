@@ -1,6 +1,6 @@
 cabal-version:      3.0
 name:               bgmonad
-version:            0.1.0
+version:            0.1.1
 synopsis:           A living wallpaper for Wayland, written and configured in Haskell
 description:
   bgmonad draws the desktop background of Wayland compositors with

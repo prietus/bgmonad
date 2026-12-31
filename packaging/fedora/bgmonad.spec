@@ -6,7 +6,7 @@
 %{?haskell_setup}
 
 Name:           %{pkg_name}
-Version:        0.1.0
+Version:        0.1.1
 Release:        1%{?dist}
 Summary:        Living wallpaper for Wayland, written and configured in Haskell
 
@@ -143,5 +143,9 @@ This package provides the Haskell %{name} profiling library.
 
 
 %changelog
+* Thu Dec 31 2026 Carlos Prieto Ortiz <prietus@live.com> - 0.1.1-1
+- liveFps, the still wallpaper, sway and ten wallpapers
+- The configuration is compiled again after a new bgmonad is installed
+
 * Mon Nov 23 2026 Carlos Prieto Ortiz <prietus@live.com> - 0.1.0-1
 - First release
